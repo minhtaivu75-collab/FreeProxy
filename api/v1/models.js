@@ -1,9 +1,4 @@
-const ALLOWED_MODELS = [
-    "mimo-v2.5-free",
-    "deepseek-v4-flash-free",
-    "nemotron-3-ultra-free",
-    "north-mini-code-free",
-    "mythomax"
+const ALLOWED_MODELS = ["mimo-v2.6-flash-free", "deepseek-v4.1-flash-free", "big-pickle", "nemotron-3.5-lightning-free", "mythomax"]; 
 ];
 
 const CORS = {
