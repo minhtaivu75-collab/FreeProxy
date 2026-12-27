@@ -1,6 +1,6 @@
 const OPENCODE_URL = "https://opencode.ai/zen/v1/chat/completions";
 const CHUB_URL = "https://gateway.chub.ai/v1/chat/completions";
-const ALLOWED_MODELS = ["mimo-v2.5-free", "deepseek-v4-flash-free", "nemotron-3-ultra-free", "north-mini-code-free", "mythomax"];
+const ALLOWED_MODELS = ["mimo-v2.6-flash-free", "deepseek-v4.1-flash-free", "big-pickle", "nemotron-3.5-lightning-free", "mythomax"];
 
 export default async (request, context) => {
     if (request.method === "OPTIONS") {
